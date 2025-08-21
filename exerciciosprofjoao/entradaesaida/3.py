@@ -1,0 +1,7 @@
+x = input("Digite um número (x): ")
+y = input("Digite outro número (y): ")
+temp = float(x)
+x = float(y)
+y = float(temp)
+print("x é:", x)
+print("y é:", temp)
